@@ -1,0 +1,117 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+  width: 90%;
+  max-width: 600px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-section{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input{
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+button{
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover{
+  background: #0056b3;
+}
+
+ul{
+  margin-top: 20px;
+  list-style: none;
+}
+
+li{
+  background: #f4f4f4;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.task-info{
+  flex: 1;
+}
+
+.completed{
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task-buttons{
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.complete-btn{
+  background: green;
+}
+
+.edit-btn{
+  background: orange;
+}
+
+.delete-btn{
+  background: red;
+}
+
+.complete-btn:hover{
+  background: darkgreen;
+}
+
+.edit-btn:hover{
+  background: darkorange;
+}
+
+.delete-btn:hover{
+  background: darkred;
+}
+
+small{
+  color: #666;
+}
